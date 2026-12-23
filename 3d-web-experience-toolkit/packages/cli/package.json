@@ -1,0 +1,31 @@
+{
+  "name": "@3dx/cli",
+  "version": "0.1.0",
+  "description": "Command-line interface for the 3D Web Experience Toolkit.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "3dx": "dist/bin.js",
+    "3dx-cli": "dist/bin.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@3dx/adapters": "^0.1.0",
+    "@3dx/core": "^0.1.0",
+    "@3dx/server": "^0.1.0",
+    "commander": "^13.1.0"
+  }
+}

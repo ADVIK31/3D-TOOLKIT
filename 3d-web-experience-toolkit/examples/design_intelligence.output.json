@@ -1,0 +1,90 @@
+{
+  "colorRoles": {
+    "background": "#ffffff",
+    "text": "#111111",
+    "surface": "#f5f5f5",
+    "border": "#dbdbdb",
+    "primary": "#ff0000",
+    "secondary": "#00ff00"
+  },
+  "typeScale": {
+    "base": "16px",
+    "ratio": 1.25,
+    "small": "13px",
+    "body": "16px",
+    "h6": "16px",
+    "h5": "20px",
+    "h4": "25px",
+    "h3": "31px",
+    "h2": "39px",
+    "h1": "49px",
+    "fontFamilies": {
+      "heading": "Inter",
+      "body": "Inter"
+    }
+  },
+  "spacingScale": {
+    "unit": 4,
+    "xs": "4px",
+    "sm": "8px",
+    "md": "16px",
+    "lg": "24px",
+    "xl": "32px",
+    "2xl": "48px",
+    "3xl": "64px"
+  },
+  "components": {
+    "button": {
+      "background": "colorRoles.primary",
+      "color": "#000000",
+      "paddingBlock": "spacingScale.sm",
+      "paddingInline": "spacingScale.md",
+      "borderRadius": "8px",
+      "fontSize": "typeScale.body"
+    },
+    "card": {
+      "background": "colorRoles.surface",
+      "border": "1px solid colorRoles.border",
+      "padding": "spacingScale.lg",
+      "borderRadius": "12px"
+    }
+  },
+  "consistencyWarnings": [
+    "Multiple near-identical colours (#ff0000, #ff1111); consolidate to one token (#ff0000)."
+  ],
+  "observed": {
+    "colors": [
+      {
+        "hex": "#ff0000",
+        "members": [
+          "#ff0000",
+          "#ff1111"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#00ff00",
+        "members": [
+          "#00ff00"
+        ],
+        "count": 1
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Inter",
+        "sizes": [
+          16,
+          32
+        ]
+      }
+    ]
+  },
+  "provenance": {
+    "observed": "measured from your input",
+    "colorRoles": "inferred: role assignment is heuristic; suggested (not observed): background, text, surface, border",
+    "typeScale": "suggested",
+    "spacingScale": "suggested",
+    "components": "suggested"
+  }
+}

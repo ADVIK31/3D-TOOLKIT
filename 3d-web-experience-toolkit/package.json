@@ -1,0 +1,39 @@
+{
+  "name": "3d-web-experience-toolkit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MCP server + CLI that gives AI coding agents safe, deterministic tools for building 3D web experiences (QA, reference capture, Three.js/R3F scaffolding, animation, perf, Blender export).",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "clean": "node scripts/clean.mjs",
+    "typecheck": "tsc -b",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "pretest": "npm run build",
+    "test": "node scripts/run-tests.mjs",
+    "test:unit": "node scripts/run-tests.mjs unit",
+    "test:integration": "node scripts/run-tests.mjs integration",
+    "test:e2e": "node scripts/run-tests.mjs e2e",
+    "docs": "node scripts/generate-docs.mjs",
+    "examples": "node scripts/generate-examples.mjs",
+    "serve": "node packages/cli/dist/bin.js serve",
+    "pack": "npm run build && npm pack --workspaces"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@types/node": "^22.0.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.0.0",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.0.0"
+  }
+}

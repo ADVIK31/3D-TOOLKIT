@@ -1,0 +1,48 @@
+{
+  "name": "@3dx/server",
+  "version": "0.1.0",
+  "description": "MCP (Model Context Protocol) server exposing the 3D Web Experience Toolkit tools over stdio.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "3dx-mcp-server": "dist/bin.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@3dx/core": "^0.1.0"
+  },
+  "optionalDependencies": {
+    "playwright": "^1.63.0",
+    "sharp": "^0.35.0",
+    "typescript": "~6.0.3"
+  },
+  "peerDependenciesMeta": {
+    "tesseract.js": {
+      "optional": true
+    },
+    "axe-core": {
+      "optional": true
+    },
+    "lighthouse": {
+      "optional": true
+    }
+  },
+  "peerDependencies": {
+    "tesseract.js": ">=5",
+    "axe-core": ">=4",
+    "lighthouse": ">=12"
+  }
+}

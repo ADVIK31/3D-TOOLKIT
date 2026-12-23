@@ -1,0 +1,23 @@
+{
+  "sceneSpec": {
+    "objects": [
+      {
+        "type": "particles",
+        "id": "dust",
+        "count": 5000
+      }
+    ]
+  },
+  "screenshots": [],
+  "viewports": [
+    {
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "projectRoot": "."
+}

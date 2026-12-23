@@ -1,0 +1,12 @@
+{
+  "observedColors": [
+    "#ff0000",
+    "#ff1111",
+    "#00ff00"
+  ],
+  "observedFonts": [
+    "Inter 16px",
+    "Inter 32px"
+  ],
+  "projectRoot": "."
+}

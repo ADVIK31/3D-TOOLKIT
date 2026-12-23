@@ -1,0 +1,26 @@
+{
+  "sceneSpec": {
+    "background": "#101820",
+    "camera": {
+      "position": [
+        0,
+        2,
+        6
+      ]
+    },
+    "lights": [
+      {
+        "type": "ambient",
+        "intensity": 0.5
+      }
+    ],
+    "objects": [
+      {
+        "type": "box",
+        "material": "metal",
+        "color": "orange"
+      }
+    ]
+  },
+  "projectRoot": "."
+}

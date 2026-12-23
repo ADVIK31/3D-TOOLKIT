@@ -1,0 +1,18 @@
+{
+  "materials": [
+    {
+      "name": "OrangeMetal",
+      "threeCode": "<meshStandardMaterial color=\"#ff8a00\" metalness={1} roughness={0.35} />"
+    }
+  ],
+  "lights": [
+    "<ambientLight color=\"#ffd2a1\" intensity={0.4} />",
+    "<directionalLight color=\"#ff9a4d\" intensity={2} position={[-5, 2, 3]} />"
+  ],
+  "environment": "<Environment preset=\"sunset\" />",
+  "notes": [
+    "Metal and transmissive materials need an environment map to show reflections.",
+    "Starting values only; verify by rendering. <Environment> comes from @react-three/drei and loads its HDRI from a CDN by default."
+  ],
+  "inferred": true
+}
