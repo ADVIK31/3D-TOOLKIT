@@ -1,0 +1,95 @@
+{
+  "rootNode": {
+    "tag": "body",
+    "box": {
+      "x": 8,
+      "y": 21,
+      "w": 1264,
+      "h": 76
+    },
+    "children": [
+      {
+        "tag": "h1",
+        "box": {
+          "x": 8,
+          "y": 21,
+          "w": 1264,
+          "h": 37
+        },
+        "text": "Sample"
+      },
+      {
+        "tag": "a",
+        "box": {
+          "x": 8,
+          "y": 80,
+          "w": 54,
+          "h": 17
+        },
+        "text": "Explore"
+      }
+    ]
+  },
+  "styles": [
+    {
+      "kind": "color",
+      "color": "#101820",
+      "elements": 1,
+      "properties": [
+        "background-color"
+      ]
+    },
+    {
+      "kind": "color",
+      "color": "#f2f2f2",
+      "elements": 1,
+      "properties": [
+        "color"
+      ]
+    },
+    {
+      "kind": "color",
+      "color": "#ff8800",
+      "elements": 1,
+      "properties": [
+        "color"
+      ]
+    },
+    {
+      "kind": "font",
+      "fontFamily": "sans-serif",
+      "fontSize": "32px",
+      "fontWeight": "700",
+      "elements": 1
+    },
+    {
+      "kind": "font",
+      "fontFamily": "sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "elements": 1
+    }
+  ],
+  "screenshot": "data:image/png;base64,iVBORw0KGgoAAAANSU…[abbreviated]",
+  "assets": {
+    "images": [],
+    "scripts": [],
+    "stylesheets": []
+  },
+  "metadata": {
+    "mode": "browser",
+    "source": "page.html",
+    "finalUrl": "page.html",
+    "status": 200,
+    "title": "Sample",
+    "lang": "en",
+    "viewport": "",
+    "description": "",
+    "viewportSize": "1280x800",
+    "canvasCount": 0,
+    "nodeCount": 3,
+    "fetchedAt": "2026-12-23T03:42:55.795Z",
+    "blockedRequests": 0
+  },
+  "warnings": []
+}

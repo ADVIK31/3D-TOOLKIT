@@ -1,0 +1,9 @@
+{
+  "errorClass": "ThreeJS WebGL",
+  "context": "No parseable stack frames were supplied.",
+  "suggestedFix": "Your mesh geometry is invalid (NaN vertices). Check the data feeding the position attribute, avoid division by zero when generating vertices, then call geometry.computeBoundingSphere() and computeVertexNormals().",
+  "confidence": "high",
+  "matchedRule": "three-nan",
+  "docs": "https://threejs.org/docs/",
+  "inferred": true
+}

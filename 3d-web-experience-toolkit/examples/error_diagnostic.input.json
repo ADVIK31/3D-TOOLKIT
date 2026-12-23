@@ -1,0 +1,5 @@
+{
+  "errorMessage": "THREE.BufferGeometry.computeBoundingSphere(): Computed radius is NaN.",
+  "stackTrace": "",
+  "projectRoot": "."
+}

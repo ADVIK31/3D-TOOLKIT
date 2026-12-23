@@ -1,0 +1,17 @@
+export * from './registry.js';
+export * from './mcp.js';
+export * from './options.js';
+export * from './start.js';
+export * from './dependencies.js';
+export * from './tools/index.js';
+export { buildTokens } from './tools/design-intelligence.js';
+export { suggestMaterials } from './tools/material-lighting.js';
+export { planAnimations } from './tools/animation-architect.js';
+export { generateScene } from './tools/scene-architect.js';
+export { detectRegions, dominantColors, segmentRuns } from './tools/screenshot-analyzer.js';
+export { adapt } from './tools/responsive-adapter.js';
+export { suggest as suggestPerformance } from './tools/performance-analyzer.js';
+export { RULES as ERROR_RULES, parseFrames } from './tools/error-diagnostic.js';
+export { BLENDER_SCRIPT } from './tools/blender-assistant.js';
+export type { SceneSpec } from './lib/scene-spec.js';
+export { startEgressProxy } from './lib/egress-proxy.js';

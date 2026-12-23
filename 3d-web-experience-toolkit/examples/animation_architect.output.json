@@ -1,0 +1,10 @@
+{
+  "motionSnippets": [
+    "// Motion: box.rotation.x (load)\nimport { animate } from 'motion';\nuseEffect(() => {\n  if (!boxRef.current) return;\n  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;\n  const controls = animate(boxRef.current.rotation, { \"x\": Math.PI }, { duration: reduceMotion ? 0 : 2, ease: \"easeInOut\" });\n  return () => controls.stop();\n}, []);"
+  ],
+  "gsapSnippets": [],
+  "cleanupNotes": "Snippets are suggestions to review and place inside a React component (add useEffect/useRef imports and declare the refs). Every imperative animation returns a cleanup: keep it, or animations leak across unmounts and hot reloads. One owner per property: do not let a second library (or a useFrame loop) write a property listed here. Reduced motion is respected: durations collapse to 0 and repeats are disabled when prefers-reduced-motion is set.",
+  "warnings": [
+    "actions[0]: no \"to\" value; assumed Math.PI for rotation.x."
+  ]
+}

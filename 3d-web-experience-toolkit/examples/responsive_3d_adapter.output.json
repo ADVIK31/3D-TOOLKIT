@@ -1,0 +1,24 @@
+{
+  "recommendations": [
+    "Consider hiding heavy objects on viewports narrower than 600px (dust), or swapping in lighter variants.",
+    "Consider reducing particles \"dust\" from 5000 to about 1500 on mobile.",
+    "Consider capping pixel ratio on mobile: <Canvas dpr={[1, 1.5]}>.",
+    "Consider widening framing for mobile (390x844) (aspect 0.46 vs 1.6): move the camera from distance 6.3 to about 12.6, or raise fov from 50 to about 86."
+  ],
+  "plan": [
+    {
+      "viewport": "mobile (390x844)",
+      "class": "mobile",
+      "actions": [
+        "Consider hiding heavy objects on viewports narrower than 600px (dust), or swapping in lighter variants.",
+        "Consider reducing particles \"dust\" from 5000 to about 1500 on mobile.",
+        "Consider capping pixel ratio on mobile: <Canvas dpr={[1, 1.5]}>.",
+        "Consider widening framing for mobile (390x844) (aspect 0.46 vs 1.6): move the camera from distance 6.3 to about 12.6, or raise fov from 50 to about 86."
+      ]
+    }
+  ],
+  "warnings": [
+    "screenshots and viewports differ in length; they are matched by index."
+  ],
+  "inferred": true
+}
